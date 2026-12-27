@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="76" viewBox="0 0 840 76" role="img" aria-label="Swift, SwiftUI, UIKit, RIBs, Rust, Tauri, Kotlin, Flutter, TypeScript, Python">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;fill:#f0f6fc}
+.p{animation:in .5s ease-out both}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.p{animation:none}}
+</style>
+<g class="p" style="animation-delay:0.00s"><rect x="1" y="1" width="84.0" height="32" rx="16" fill="#0d1117" stroke="#30363d"/><circle cx="19" cy="17" r="5" fill="#f05138"/><text x="31" y="22" textLength="42.0" lengthAdjust="spacingAndGlyphs">Swift</text></g>
+<g class="p" style="animation-delay:0.08s"><rect x="95.0" y="1" width="100.8" height="32" rx="16" fill="#0d1117" stroke="#30363d"/><circle cx="113.0" cy="17" r="5" fill="#2396f3"/><text x="125.0" y="22" textLength="58.8" lengthAdjust="spacingAndGlyphs">SwiftUI</text></g>
+<g class="p" style="animation-delay:0.16s"><rect x="205.8" y="1" width="84.0" height="32" rx="16" fill="#0d1117" stroke="#30363d"/><circle cx="223.8" cy="17" r="5" fill="#5ac8fa"/><text x="235.8" y="22" textLength="42.0" lengthAdjust="spacingAndGlyphs">UIKit</text></g>
+<g class="p" style="animation-delay:0.24s"><rect x="299.8" y="1" width="75.6" height="32" rx="16" fill="#0d1117" stroke="#30363d"/><circle cx="317.8" cy="17" r="5" fill="#c9d1d9"/><text x="329.8" y="22" textLength="33.6" lengthAdjust="spacingAndGlyphs">RIBs</text></g>
+<g class="p" style="animation-delay:0.32s"><rect x="385.4" y="1" width="75.6" height="32" rx="16" fill="#0d1117" stroke="#30363d"/><circle cx="403.4" cy="17" r="5" fill="#dea584"/><text x="415.4" y="22" textLength="33.6" lengthAdjust="spacingAndGlyphs">Rust</text></g>
+<g class="p" style="animation-delay:0.40s"><rect x="471.0" y="1" width="84.0" height="32" rx="16" fill="#0d1117" stroke="#30363d"/><circle cx="489.0" cy="17" r="5" fill="#ffc131"/><text x="501.0" y="22" textLength="42.0" lengthAdjust="spacingAndGlyphs">Tauri</text></g>
+<g class="p" style="animation-delay:0.48s"><rect x="565.0" y="1" width="92.4" height="32" rx="16" fill="#0d1117" stroke="#30363d"/><circle cx="583.0" cy="17" r="5" fill="#a97bff"/><text x="595.0" y="22" textLength="50.4" lengthAdjust="spacingAndGlyphs">Kotlin</text></g>
+<g class="p" style="animation-delay:0.56s"><rect x="667.4" y="1" width="100.8" height="32" rx="16" fill="#0d1117" stroke="#30363d"/><circle cx="685.4" cy="17" r="5" fill="#54c5f8"/><text x="697.4" y="22" textLength="58.8" lengthAdjust="spacingAndGlyphs">Flutter</text></g>
+<g class="p" style="animation-delay:0.64s"><rect x="1" y="43" width="126.0" height="32" rx="16" fill="#0d1117" stroke="#30363d"/><circle cx="19" cy="59" r="5" fill="#3178c6"/><text x="31" y="64" textLength="84.0" lengthAdjust="spacingAndGlyphs">TypeScript</text></g>
+<g class="p" style="animation-delay:0.72s"><rect x="137.0" y="43" width="92.4" height="32" rx="16" fill="#0d1117" stroke="#30363d"/><circle cx="155.0" cy="59" r="5" fill="#ffd43b"/><text x="167.0" y="64" textLength="50.4" lengthAdjust="spacingAndGlyphs">Python</text></g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="180" viewBox="0 0 840 180" role="img" aria-label="Alif Ramadhoni. iOS, macOS and back end developer. I build Git clients, API clients and debuggers. Swift · Rust · Kotlin · TypeScript">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.n{font-size:34px;font-weight:700;fill:#f0f6fc}
+.m{font-size:18px;fill:#7ee787}
+.cur{fill:#7ee787}
+@keyframes w0{0%{width:0;animation-timing-function:steps(33,end)}13.33%,29.17%{width:356.4px}33.17%,100%{width:0}}
+@keyframes c0{0%{transform:translateX(0);animation-timing-function:steps(33,end)}13.33%,29.17%{transform:translateX(356.4px)}33.17%,100%{transform:translateX(0)}}
+@keyframes v0{0%{opacity:1}0.00%{opacity:1}33.17%,100%{opacity:0}}
+#r0{animation:w0 12.0s linear infinite}
+#g0{opacity:0;animation:v0 12.0s step-end infinite}
+#k0{animation:c0 12.0s linear infinite}
+@keyframes w1{0%,33.33%{width:0;animation-timing-function:steps(46,end)}46.67%,62.50%{width:496.8px}66.50%,100%{width:0}}
+@keyframes c1{0%,33.33%{transform:translateX(0);animation-timing-function:steps(46,end)}46.67%,62.50%{transform:translateX(496.8px)}66.50%,100%{transform:translateX(0)}}
+@keyframes v1{0%{opacity:0}33.33%{opacity:1}66.50%,100%{opacity:0}}
+#r1{animation:w1 12.0s linear infinite}
+#g1{opacity:0;animation:v1 12.0s step-end infinite}
+#k1{animation:c1 12.0s linear infinite}
+@keyframes w2{0%,66.67%{width:0;animation-timing-function:steps(34,end)}80.00%,95.83%{width:367.2px}99.83%,100%{width:0}}
+@keyframes c2{0%,66.67%{transform:translateX(0);animation-timing-function:steps(34,end)}80.00%,95.83%{transform:translateX(367.2px)}99.83%,100%{transform:translateX(0)}}
+@keyframes v2{0%{opacity:0}66.67%{opacity:1}99.83%,100%{opacity:0}}
+#r2{animation:w2 12.0s linear infinite}
+#g2{opacity:0;animation:v2 12.0s step-end infinite}
+#k2{animation:c2 12.0s linear infinite}
+.still{display:none}
+@media (prefers-reduced-motion:reduce){.anim{display:none}.still{display:inline}}
+</style>
+<rect width="840" height="180" rx="12" fill="#0d1117"/>
+<circle cx="28" cy="26" r="6" fill="#ff5f56"/><circle cx="48" cy="26" r="6" fill="#ffbd2e"/><circle cx="68" cy="26" r="6" fill="#27c93f"/>
+<text class="n" x="40" y="88">Alif Ramadhoni</text>
+<g class="anim"><clipPath id="p0"><rect id="r0" x="40" y="110" width="0" height="32"/></clipPath>
+<g id="g0"><text class="m" x="40" y="132" textLength="356.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#p0)">iOS, macOS and back end developer</text><rect id="k0" class="cur" x="42" y="115" width="9" height="21"/></g><clipPath id="p1"><rect id="r1" x="40" y="110" width="0" height="32"/></clipPath>
+<g id="g1"><text class="m" x="40" y="132" textLength="496.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#p1)">I build Git clients, API clients and debuggers</text><rect id="k1" class="cur" x="42" y="115" width="9" height="21"/></g><clipPath id="p2"><rect id="r2" x="40" y="110" width="0" height="32"/></clipPath>
+<g id="g2"><text class="m" x="40" y="132" textLength="367.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#p2)">Swift · Rust · Kotlin · TypeScript</text><rect id="k2" class="cur" x="42" y="115" width="9" height="21"/></g></g>
+<text class="m still" x="40" y="132" textLength="356.4">iOS, macOS and back end developer</text>
+</svg>
